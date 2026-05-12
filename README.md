@@ -25,26 +25,10 @@ L’utilisateur peut :
 
 ---
 
-## Structure du projet
-
-```text
-ContactManagers/
-│
-├── src/
-│   ├── Contact.java
-│   ├── ContactManagers.java
-│   └── Main.java
-│
-└── README.md
-```
-
----
-
 ## Description des classes
 
 ### `Contact.java`
 
-Cette classe représente un contact avec :
 - un nom (`name`)
 - un numéro de téléphone (`phoneNumber`)
 
